@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PagedArray/PagedArray.vcxproj" Id="1766711d-f300-47c1-98cc-d595e8a20cc5" />
+</Solution>
